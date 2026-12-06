@@ -1,6 +1,5 @@
 # CC104_BSIT-WMT-Group-MemoryMatchingGame
 # Memory Matching Game - CC104
-
 Subject: CC104 - Data Structures and Algorithms
 Section BSIT - WMT 2-2
 Group: Group 10
